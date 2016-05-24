@@ -1,4 +1,3 @@
-# COSMIC-sizing-tool UI Principles
 This page explains the common principles guiding the UI development of the COSMIC-sizing-tool.
 ## Look & feel
 Use the same fonts and colors as in GitHub.
